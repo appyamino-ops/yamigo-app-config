@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 3,
   "latestVersionName": "1.0.2",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "whatsNew": "• Instant PDF & video lecture loading\n• Auto-scrolling updates & smoother performance\n• Ad & stability improvements",
   "updateUrl": "https://github.com/appyamino-ops/yamigo-app-config/releases",
   "shareAppUrl": "https://github.com/appyamino-ops/yamigo-app-config/releases/latest",
