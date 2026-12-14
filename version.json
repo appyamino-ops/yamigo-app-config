@@ -1,7 +1,42 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "1.0.1",
-  "forceUpdate": true,
-  "whatsNew": "• Instant video & PDF page loading\n• Smoother experience & bug fixes",
-  "updateUrl": "https://github.com/appyamiro-ops/yamigo-app-config/releases"
+  "latestVersionCode": 3,
+  "latestVersionName": "1.0.2",
+  "forceUpdate": false,
+  "whatsNew": "• Instant PDF & video lecture loading\n• Auto-scrolling updates & smoother performance\n• Ad & stability improvements",
+  "updateUrl": "https://github.com/appyamino-ops/yamigo-app-config/releases",
+  "bannerAutoScrollIntervalMs": 4500,
+  "adminBanners": [
+    {
+      "enabled": true,
+      "bannerId": "banner_focus_1",
+      "style": "PROMO",
+      "imageMode": "CARD_BANNER",
+      "imageUrl": "",
+      "targetTabs": ["HOME"],
+      "badgeText": "FOCUS",
+      "title": "45-Min Distraction-Free Sprint",
+      "message": "Block reels & games with Focus Shield while studying.",
+      "buttonText": "Start Timer",
+      "actionType": "OPEN_TAB",
+      "actionTarget": "FOCUS_Z",
+      "dismissible": true,
+      "expiresAtEpochMs": 0
+    },
+    {
+      "enabled": true,
+      "bannerId": "banner_doubt_1",
+      "style": "INFO",
+      "imageMode": "CARD_BANNER",
+      "imageUrl": "",
+      "targetTabs": ["HOME", "PROFILE"],
+      "badgeText": "AI NOTES",
+      "title": "Handwritten A4 Topper PDFs",
+      "message": "Solve any NCERT/PYQ doubt & export clean A4 handwritten notes.",
+      "buttonText": "Ask Doubt",
+      "actionType": "OPEN_TAB",
+      "actionTarget": "DOUBT_AI",
+      "dismissible": true,
+      "expiresAtEpochMs": 0
+    }
+  ]
 }
