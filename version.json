@@ -4,6 +4,8 @@
   "forceUpdate": false,
   "whatsNew": "• Instant PDF & video lecture loading\n• Auto-scrolling updates & smoother performance\n• Ad & stability improvements",
   "updateUrl": "https://github.com/appyamino-ops/yamigo-app-config/releases",
+  "shareAppUrl": "https://github.com/appyamino-ops/yamigo-app-config/releases/latest",
+  "shareMessage": "Study distraction-free for NEET & MHT-CET with YamiGo! Download the app:",
   "bannerAutoScrollIntervalMs": 4500,
   "adminBanners": [
     {
@@ -11,7 +13,7 @@
       "bannerId": "banner_focus_1",
       "style": "PROMO",
       "imageMode": "CARD_BANNER",
-      "imageUrl": "https://github.com/appyamino-ops/yamigo-app-config/blob/main/ic_yamigo_app_logo.webp",
+      "imageUrl": "https://raw.githubusercontent.com/appyamino-ops/yamigo-app-config/main/ic_yamigo_app_logo.webp",
       "targetTabs": ["HOME"],
       "badgeText": "",
       "title": "45-Min Distraction-Free Sprint",
