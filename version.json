@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 3,
   "latestVersionName": "1.0.2",
-  "forceUpdate": false,
-  "whatsNew": "• Faster A4 handwritten PDF loading\n• Smoother YamiGo Video Player & Native Ads\n• Bug fixes & performance boost",
+  "forceUpdate": true,
+  "whatsNew": "• Instant video & PDF page loading\n• Smoother experience & bug fixes",
   "updateUrl": "https://github.com/appyamiro-ops/yamigo-app-config/releases"
 }
