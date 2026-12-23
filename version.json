@@ -22,7 +22,7 @@
     {
       "enabled": true,
       "bannerId": "banner_img_1",
-      "imageUrl": "https://github.com/appyamino-ops/yamigo-app-config/blob/bcead89c365036a5cca62ac51369617e48bebfde/1798034827647.png",
+      "imageUrl": "https://raw.githubusercontent.com/appyamino-ops/yamigo-app-config/main/1798034827647.png",
       "targetTabs": ["HOME"],
       "actionType": "OPEN_TAB",
       "actionTarget": "FOCUS_Z",
