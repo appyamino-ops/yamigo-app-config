@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 3,
-  "latestVersionName": "1.0.2",
+  "latestVersionCode": 2,
+  "latestVersionName": "1.0.1",
   "forceUpdate": false,
   "whatsNew": "• Image-only fast banners & Home spotlight\n• Faster splash screen preloading\n• Push & in-app notification controls",
   "updateUrl": "https://github.com/appyamino-ops/yamigo-app-config/releases",
@@ -8,7 +8,7 @@
   "shareMessage": "Study distraction-free for NEET & MHT-CET with YamiGo! Download the app:",
   "bannerAutoScrollIntervalMs": 4500,
   "homeOverlayBanner": {
-    "enabled": true,
+    "enabled": false,
     "bannerId": "home_big_promo_1",
     "imageUrl": "https://raw.githubusercontent.com/appyamino-ops/yamigo-app-config/main/ic_yamigo_app_logo.webp",
     "widthPercent": 86,
