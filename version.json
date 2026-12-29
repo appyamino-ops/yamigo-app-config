@@ -31,7 +31,7 @@
     {
       "enabled": true,
       "bannerId": "banner_img_2",
-      "imageUrl": "https://raw.githubusercontent.com/appyamino-ops/yamigo-app-config/main/ic_yamigo_app_logo.webp",
+      "imageUrl": "https://raw.githubusercontent.com/appyamino-ops/yamigo-app-config/main/IMG_20261229_084019.png",
       "targetTabs": ["HOME", "PROFILE"],
       "actionType": "OPEN_TAB",
       "actionTarget": "DOUBT_AI",
